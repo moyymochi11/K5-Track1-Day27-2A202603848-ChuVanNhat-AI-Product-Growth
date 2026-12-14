@@ -13,7 +13,7 @@ Cách làm: [docs/06](../docs/06-tram-4-luat.md). Khuôn: **NẾU** chỉ số v
 - NẾU: L3 (chi phí AI của top 10% người trả phí dùng nặng ÷ 99.000đ) > 60% (> 59.400đ/người/tháng)
 - TRONG: 2 tuần liên tiếp (quy đổi tháng)
 - VÀ: có ≥ 50 khách trả phí đang hoạt động
-- THÌ: Giới hạn trần mức dùng công bằng (fair-use cap theo số giờ ghi âm/tháng) cho gói 99.000đ và tách gói Pro giá cao hơn cho nhóm dùng nặng
+- THÌ: Ngừng cấp mức dùng không giới hạn cho gói 99.000đ (áp fair-use cap theo số giờ ghi âm/tháng) và tách gói Pro giá cao hơn cho nhóm dùng nặng
 - KHÔNG THÌ: Không tăng giá gói 99.000đ cho toàn bộ 90% người dùng nhẹ để bù lỗ cho nhóm dùng nặng
 
 ## Luật 3 · O1 ⏹

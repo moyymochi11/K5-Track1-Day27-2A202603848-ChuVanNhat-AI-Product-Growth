@@ -23,7 +23,7 @@ Cách làm: [docs/07](../docs/07-tram-5-cong-va-dashboard.md). Đã tô màu the
 ## 5 luật (⏹ = luật ngừng)
 
 1. ⏹ NẾU L1 < 91,5% TRONG 2 đợt đăng ký liên tiếp VÀ mỗi đợt ≥ 200 người ở D30 THÌ đóng băng 100% quảng cáo 3 tuần, phỏng vấn 15 người rời bỏ và sửa luồng giữ chân KHÔNG THÌ không đổ thêm tiền quảng cáo để bù người rơi.
-2. ⏹ NẾU L3 > 60% TRONG 2 tuần liên tiếp VÀ ≥ 50 khách trả phí THÌ giới hạn trần mức dùng công bằng (fair-use cap) cho gói 99.000đ và tách gói Pro cho nhóm dùng nặng KHÔNG THÌ không tăng giá gói 99.000đ cho toàn bộ 90% người dùng nhẹ.
+2. ⏹ NẾU L3 > 60% TRONG 2 tuần liên tiếp VÀ ≥ 50 khách trả phí THÌ ngừng cấp mức dùng không giới hạn cho gói 99.000đ (áp fair-use cap) và tách gói Pro cho nhóm dùng nặng KHÔNG THÌ không tăng giá gói 99.000đ cho toàn bộ 90% người dùng nhẹ.
 3. ⏹ NẾU O1 < 5,0% TRONG 2 tuần liên tiếp VÀ ≥ 300 tài khoản miễn phí có biên bản thật/tuần THÌ ngừng mở rộng quảng cáo mới và chạy A/B test paywall sau cuộc họp thứ 3 KHÔNG THÌ không tung mã giảm giá sâu đại trà.
 4. NẾU O2 > 8,5% TRONG 2 chu kỳ tháng liên tiếp VÀ ≥ 100 khách đến kỳ gia hạn THÌ gọi trực tiếp 20 khách vừa hủy và phát hành bản vá 2 lỗi biên bản lớn nhất trong 2 tuần KHÔNG THÌ không ẩn nút hủy hay làm khó thao tác hủy.
 5. ⏹ NẾU O3 > 25% TRONG 2 tuần liên tiếp THÌ cắt giới hạn gói miễn phí từ 3 xuống 2 cuộc họp/tháng và chuyển gói miễn phí sang mô hình AI rẻ hơn KHÔNG THÌ không giữ giới hạn miễn phí rộng rãi chỉ để khoe lượt tải.
@@ -35,7 +35,7 @@ Cách làm: [docs/07](../docs/07-tram-5-cong-va-dashboard.md). Đã tô màu the
 
 | Cổng | Chỉ số | Ngưỡng | Bằng chứng | Nếu trượt |
 |---|---|---|---|---|
-| Ngày 30 | L2 · Tỷ lệ kích hoạt ngày đầu (D1 Activation) | ≥ 30% tài khoản mới xuất ≥ 1 biên bản họp thật trong 24 giờ và chốt xong mốc nền 2 tuần | Báo cáo Product Analytics ngày 13/01/2027 + log phỏng vấn 15 người dùng mới | FIX: rút gọn luồng ghi âm đầu tiên từ 4 xuống 2 bước trong 30 ngày (chỉ FIX một lần) |
+| Ngày 30 | L2 · Kích hoạt ngày đầu (D1 Activation) | ≥ 30% tài khoản mới xuất ≥ 1 biên bản họp thật trong 24 giờ và chốt xong mốc nền 2 tuần | Báo cáo Product Analytics ngày 13/01/2027 + log phỏng vấn 15 người dùng mới | FIX: rút gọn luồng ghi âm đầu tiên từ 4 xuống 2 bước trong 30 ngày (chỉ FIX một lần) |
 | Ngày 60 | L1 · Độ phẳng đường giữ chân sau D30 | ≥ 94,4% giữa W4 và W7 (rơi ≤ 5,6%/tháng) trên đợt sau khi siết tệp quảng cáo | Bảng cohort theo tuần (W0–W7) xuất từ analytics ngày 12/02/2027 cho ≥ 200 người/đợt | PIVOT: đổi người trả tiền từ cá nhân sang đội/doanh nghiệp nhỏ (B2B) hoặc tính tiền theo giờ ghi âm |
 | Ngày 90 | O1 · Tỷ lệ chuyển đổi miễn phí sang trả phí | > 8,5% người dùng miễn phí có ≥ 1 biên bản thật trả phí trong 30 ngày | Báo cáo đối chiếu cổng thanh toán và Product Analytics ngày 14/03/2027 | KILL: dừng mô hình B2C freemium cá nhân và chuyển đội ngũ sang sản phẩm khác |
 
