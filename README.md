@@ -114,6 +114,6 @@ Giờ tính từ lúc bắt đầu buổi. Giảng viên có thể xê dịch t�
 
 <!-- Viết ở Trạm 5, sau khi đã tô màu dashboard. Mỗi dòng một câu, có số. -->
 
-- Đèn bật trước: <!-- Điền: id và tên chỉ số, đang bao nhiêu, màu gì (XANH / VÀNG / ĐỎ / XÁM) -->
-- Luật chạy đầu tiên: <!-- Điền: "Luật N", vì số nào trong Khối 2 vượt ngưỡng nào -->
-- Tôi sẽ KHÔNG: <!-- Điền: việc bạn sẽ không làm dù đèn đỏ (vế KHÔNG THÌ của luật đó) -->
+- Đèn bật trước: L1 · Độ phẳng đường giữ chân sau D30, hiện 65,0% ở Đợt 3 (W6/W4 = 13 ÷ 20 sau chiến dịch quảng cáo lớn), màu ĐỎ.
+- Luật chạy đầu tiên: Luật 2 (⏹), vì L3 (chi phí AI nhóm dùng nặng) đạt 85,9% (85.000đ ÷ 99.000đ), vượt ngưỡng đỏ 60% suốt 4 tuần tháng đầu trên 610 khách trả phí (kế tiếp là Luật 5 khi O3 = 37,3% > 25%).
+- Tôi sẽ KHÔNG: Không tăng giá gói 99.000đ cho toàn bộ 90% người dùng nhẹ để bù lỗ cho 10% người dùng nặng (và không đổ thêm tiền quảng cáo khi Đợt 3 đang rơi).
